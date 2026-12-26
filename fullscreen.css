@@ -1,0 +1,76 @@
+html[data-wf-fs-active] {
+  overflow: hidden !important;
+  scrollbar-gutter: auto !important;
+}
+
+[data-wf-fs]:not([data-wf-fs="root"]) {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  transform: none !important;
+  translate: none !important;
+  rotate: none !important;
+  scale: none !important;
+}
+
+:where([data-wf-fs="popover"][popover]:popover-open) {
+  border: 0;
+  padding: 0;
+  color: inherit;
+  background-color: transparent;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+:where(body[data-wf-fs="popover"][popover]:popover-open) {
+  overflow: auto;
+}
+
+:where([data-wf-fs="popover"], [data-wf-fs="modal"])::backdrop {
+  background: #000;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+[data-wf-fs="fallback"] {
+  z-index: 2147483647 !important;
+}
+
+:where([data-wf-fs="fallback"]) {
+  background-color: #000;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+iframe[data-wf-fs]:not([data-wf-fs="root"]) {
+  border: 0 !important;
+  padding: 0 !important;
+}
+
+:where(img[data-wf-fs], video[data-wf-fs]) {
+  object-fit: contain;
+}
+
+[data-wf-fs-ancestor] {
+  transform: none !important;
+  translate: none !important;
+  rotate: none !important;
+  scale: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  perspective: none !important;
+  contain: none !important;
+  will-change: auto !important;
+  clip-path: none !important;
+  mask: none !important;
+  overflow: visible !important;
+  isolation: auto !important;
+  z-index: auto !important;
+}
